@@ -196,6 +196,20 @@ textarea {
   box-shadow: 0 8px 26px rgba(79, 227, 255, 0.28);
 }
 
+.brand__mark--img {
+  overflow: hidden;
+  padding: 0;
+  background: none;
+  box-shadow: 0 8px 26px rgba(79, 227, 255, 0.18);
+}
+
+.brand__mark--img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
 .brand__text {
   display: flex;
   flex-direction: column;
