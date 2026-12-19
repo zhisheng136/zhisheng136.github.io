@@ -99,6 +99,11 @@ textarea {
   height: 100%;
   object-fit: cover;
   object-position: center;
+  opacity: 0;
+  transition: opacity 0.8s ease;
+}
+
+.video-bg__media.is-ready {
   opacity: 0.88;
 }
 

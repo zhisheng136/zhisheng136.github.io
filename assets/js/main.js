@@ -10,8 +10,11 @@
 
   /* ---------- 视频背景播放控制 ---------- */
   if (video) {
+    var videoStarted = false;
+    var videoReady = false;
+
     var tryPlay = function () {
-      if (reduceMotion || document.hidden) return;
+      if (reduceMotion || document.hidden || !videoReady) return;
       var promise = video.play();
       if (promise && typeof promise.catch === 'function') {
         promise.catch(function () {
@@ -20,7 +23,30 @@
       }
     };
 
-    tryPlay();
+    // 视频数据就绪后，淡入并播放
+    video.addEventListener('canplaythrough', function () {
+      videoReady = true;
+      video.classList.add('is-ready');
+      tryPlay();
+    });
+
+    // 触发加载：等正文渲染稳定后再开始下载视频，避免抢占首屏资源
+    var startVideo = function () {
+      if (videoStarted || reduceMotion) return;
+      videoStarted = true;
+      video.load();
+    };
+
+    if ('requestIdleCallback' in window) {
+      window.requestIdleCallback(startVideo, { timeout: 2500 });
+    } else {
+      setTimeout(startVideo, 400);
+    }
+    // 兜底：页面完全加载后仍未开始则强制开始
+    window.addEventListener('load', function () {
+      startVideo();
+    });
+
     document.addEventListener('visibilitychange', function () {
       if (document.hidden) {
         video.pause();
