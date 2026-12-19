@@ -5,8 +5,8 @@
 :root {
   --bg: #050a14;
   --bg-soft: #08111f;
-  --panel: rgba(13, 23, 40, 0.66);
-  --panel-strong: rgba(10, 18, 32, 0.88);
+  --panel: rgba(16, 27, 46, 0.94);
+  --panel-strong: rgba(12, 21, 37, 0.97);
   --line: rgba(139, 196, 232, 0.14);
   --line-strong: rgba(103, 221, 255, 0.34);
   --text: #eaf4ff;
@@ -100,7 +100,6 @@ textarea {
   object-fit: cover;
   object-position: center;
   opacity: 0.88;
-  filter: saturate(1.08) contrast(1.04);
 }
 
 .video-bg__veil {
@@ -152,10 +151,8 @@ textarea {
   right: 0;
   z-index: 100;
   height: var(--header-h);
-  background: rgba(5, 11, 21, 0.62);
+  background: rgba(6, 12, 22, 0.88);
   border-bottom: 1px solid rgba(139, 196, 232, 0.1);
-  backdrop-filter: blur(18px) saturate(140%);
-  -webkit-backdrop-filter: blur(18px) saturate(140%);
   transition: background 0.3s ease, border-color 0.3s ease;
 }
 
@@ -628,7 +625,6 @@ textarea {
   border: 1px solid var(--line-strong);
   border-radius: 12px;
   background: rgba(10, 20, 35, 0.86);
-  backdrop-filter: blur(12px);
   font-size: 12px;
   color: #d7ecff;
   box-shadow: var(--shadow);
@@ -809,8 +805,6 @@ textarea {
   border: 1px solid var(--line);
   border-radius: var(--radius);
   background: var(--panel);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
   transition: transform 0.25s ease, border-color 0.25s ease, background 0.25s ease;
 }
 
@@ -855,7 +849,6 @@ textarea {
   border: 1px solid var(--line-strong);
   border-radius: var(--radius-lg);
   background: linear-gradient(140deg, rgba(79, 227, 255, 0.09), rgba(124, 92, 255, 0.09));
-  backdrop-filter: blur(16px);
 }
 
 .about-quote__mark {
@@ -892,7 +885,6 @@ textarea {
   border: 1px solid var(--line);
   border-radius: var(--radius);
   background: var(--panel);
-  backdrop-filter: blur(14px);
 }
 
 .process-card__icon {
@@ -942,8 +934,6 @@ textarea {
   border: 1px solid var(--line);
   border-radius: var(--radius-lg);
   background: var(--panel);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
   overflow: hidden;
   transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
 }
@@ -1096,7 +1086,6 @@ textarea {
   border: 1px solid var(--line);
   border-radius: var(--radius);
   background: var(--panel);
-  backdrop-filter: blur(14px);
   transition: transform 0.25s ease, border-color 0.25s ease;
 }
 
@@ -1224,7 +1213,6 @@ textarea {
   border: 1px solid var(--line);
   border-radius: var(--radius);
   background: var(--panel);
-  backdrop-filter: blur(14px);
   transition: transform 0.25s ease, border-color 0.25s ease;
 }
 
@@ -1272,7 +1260,6 @@ textarea {
   border: 1px solid rgba(139, 196, 232, 0.22);
   border-radius: var(--radius-lg);
   background: linear-gradient(135deg, rgba(79, 227, 255, 0.1), rgba(124, 92, 255, 0.12));
-  backdrop-filter: blur(18px);
   overflow: hidden;
   text-align: center;
 }
@@ -1358,7 +1345,6 @@ textarea {
   border: 1px solid var(--line);
   border-radius: var(--radius);
   background: var(--panel);
-  backdrop-filter: blur(12px);
   transition: border-color 0.2s ease, transform 0.2s ease;
 }
 
@@ -1450,7 +1436,6 @@ textarea {
   border: 1px solid var(--line);
   border-radius: var(--radius-lg);
   background: var(--panel);
-  backdrop-filter: blur(16px);
 }
 
 .track-panel h3,
@@ -1541,7 +1526,6 @@ textarea {
   border: 1px solid var(--line);
   border-radius: var(--radius);
   background: var(--panel);
-  backdrop-filter: blur(14px);
 }
 
 .audience-card__no {
@@ -1570,7 +1554,6 @@ textarea {
   border: 1px solid var(--line);
   border-radius: var(--radius);
   background: var(--panel);
-  backdrop-filter: blur(14px);
 }
 
 .join-step__no {
@@ -1661,7 +1644,6 @@ a.contact-item:hover {
   border: 1px solid var(--line-strong);
   border-radius: var(--radius-lg);
   background: var(--panel-strong);
-  backdrop-filter: blur(20px);
   box-shadow: var(--shadow);
 }
 
@@ -1740,7 +1722,6 @@ a.contact-item:hover {
   border: 1px solid var(--line-strong);
   border-radius: var(--radius-lg);
   background: var(--panel-strong);
-  backdrop-filter: blur(20px);
   box-shadow: var(--shadow);
 }
 
@@ -1864,7 +1845,6 @@ a.contact-item:hover {
   padding-top: 64px;
   border-top: 1px solid var(--line);
   background: rgba(4, 9, 17, 0.82);
-  backdrop-filter: blur(14px);
 }
 
 .footer-grid {
@@ -1945,7 +1925,6 @@ a.contact-item:hover {
   border: 1px solid var(--line-strong);
   border-radius: 13px;
   background: rgba(9, 18, 31, 0.8);
-  backdrop-filter: blur(10px);
   color: var(--accent);
   opacity: 0;
   transform: translateY(12px);
@@ -2025,7 +2004,6 @@ a.contact-item:hover {
     padding: 24px;
     background: rgba(7, 14, 26, 0.97);
     border-left: 1px solid var(--line);
-    backdrop-filter: blur(22px);
     transform: translateX(105%);
     transition: transform 0.3s ease;
   }
