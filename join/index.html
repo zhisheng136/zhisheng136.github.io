@@ -208,7 +208,7 @@
         <p class="qr-panel__hint">选择你常用的方式，进群后可以直接联系社长。</p>
         <div class="qr-grid">
           
-            <figure class="qr-card" data-qr-key="wechat">
+            <figure class="qr-card">
               <div class="qr-card__frame">
                 <img src="../assets/images/wechat-group-qr.png" alt="微信群聊二维码" loading="lazy">
               </div>
@@ -218,7 +218,7 @@
               </figcaption>
             </figure>
           
-            <figure class="qr-card" data-qr-key="qq">
+            <figure class="qr-card">
               <div class="qr-card__frame">
                 <img src="../assets/images/qq-group-qr.jpg" alt="QQ 群聊二维码" loading="lazy">
               </div>
@@ -233,50 +233,6 @@
     </div>
   </div>
 </section>
-
-<!-- 管理员换二维码：隐藏入口 + 密码面板 -->
-<button class="admin-trigger" id="adminTrigger" type="button" aria-label="管理入口" title="">·</button>
-
-<div class="admin-modal" id="adminModal" aria-hidden="true">
-  <div class="admin-modal__backdrop" data-close-admin></div>
-  <div class="admin-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="adminTitle">
-    <button class="admin-modal__close" type="button" data-close-admin aria-label="关闭">&times;</button>
-
-    <div class="admin-step" id="adminStepLogin">
-      <span class="section-kicker">ADMIN</span>
-      <h2 class="inner-title" id="adminTitle">管理员验证</h2>
-      <p class="admin-modal__hint">请输入管理密码以更换微信群二维码。</p>
-      <label class="admin-field">
-        <span>管理密码</span>
-        <input type="password" id="adminPassword" autocomplete="off" placeholder="请输入密码">
-      </label>
-      <button class="btn btn--primary btn--block" type="button" id="adminLoginBtn">验证并进入</button>
-      <p class="admin-modal__error" id="adminError" role="alert"></p>
-    </div>
-
-    <div class="admin-step" id="adminStepEdit" hidden>
-      <span class="section-kicker">ADMIN / EDIT</span>
-      <h2 class="inner-title">更换微信二维码</h2>
-      <p class="admin-modal__hint">选择新的二维码图片，预览后保存。</p>
-
-      <div class="admin-preview" id="adminPreview">
-        <img src="../assets/images/wechat-group-qr.png" alt="当前二维码预览">
-      </div>
-
-      <label class="admin-field">
-        <span>新二维码图片</span>
-        <input type="file" id="adminFile" accept="image/*">
-      </label>
-
-      <div class="admin-modal__actions">
-        <button class="btn btn--ghost" type="button" id="adminResetBtn">恢复默认图片</button>
-        <button class="btn btn--primary" type="button" id="adminSaveBtn">保存到本机</button>
-      </div>
-      <p class="admin-modal__note">说明：纯静态网站下，换图保存在「当前浏览器」中，不会同步到服务器；其他访客看到的仍是默认二维码。</p>
-      <p class="admin-modal__status" id="adminStatus" role="status"></p>
-    </div>
-  </div>
-</div>
 
   </main>
 
